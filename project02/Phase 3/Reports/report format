@@ -1,0 +1,37 @@
+/****************************
+ * Report Name: Recent Customer Rentals in Calgary
+ * Script Name: recent_calgary_rentals_xx.sql
+ * Author:      [XX]
+ *
+ * Purpose:
+ * This report lists all movie rentals that occurred within the last year for
+ * customers located in Calgary. It formats the customer's name for readability
+ * and sorts the results chronologically to show the most recent rentals first.
+ * This is useful for a quick overview of recent customer activity.
+ *
+ * SQL Concepts Demonstrated:
+ * - Joins (INNER JOIN)
+ * - Single-row functions (CONCAT, UPPER, TO_CHAR)
+ * - Restricting and sorting data (WHERE, ORDER BY)
+ ****************************/
+
+SELECT
+    -- Use CONCAT and UPPER to format the customer's name as 'LASTNAME, Firstname'
+    CONCAT(UPPER(c.last_name), ', ', c.first_name) AS customer_name,
+    m.title AS movie_title,
+    r.rental_price_paid,
+    -- Use TO_CHAR to format the date for consistent presentation
+    TO_CHAR(r.rental_date, 'YYYY-MM-DD HH24:MI') AS rental_date
+FROM
+    vod_Customer AS c
+INNER JOIN
+    vod_Rental AS r ON c.customer_id = r.customer_id
+INNER JOIN
+    vod_Movies AS m ON r.movie_id = m.movie_id
+WHERE
+    -- Restrict results to customers in Calgary and rentals within the last year
+    c.city = 'Calgary'
+    AND r.rental_date >= NOW() - INTERVAL '1 year'
+ORDER BY
+    -- Sort the data to show the most recent rentals first
+    r.rental_date DESC;

@@ -1,0 +1,675 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simp9e0657da71d44cd0bf515646444262ee" creation-date="08/14/2025 22:49:00">
+  <meta>
+    <name>CPRG-250 final project</name>
+    <authors>Protsahan Lama</authors>
+    <description>Phase 1</description>
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="erd-entity" type="Entity" />
+        <value>27</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="erd-entity" type="Entity" />
+        <value>28</value>
+      </counter>
+      <counter>
+        <item-type type-id="erd-relationship" type="Relationship" />
+        <value>31</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.Other.EntityRelationshipDiagram</type>
+        <value>2</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Erd.ErdEntityAttribute</type>
+        <value>52</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-d18d1a48027644fc9c03eb9a8e130acc" name="" task-id-sequence="0">
+    <working-schedule uid="ws-9a7a336fb5b747648fc1a73dc28e49fe" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+    <persons>
+      <person id="">
+        <first-name>Protsahan</first-name>
+        <last-name>Lama</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-1fd958c2a4024eb8a44501646a055437" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+      <person id="">
+        <first-name>Protsahan</first-name>
+        <last-name>Lama</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-7fa6e20353fe4c1a99148403ea3ca9c4" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="integer" name="integer" />
+        <type id="int" name="int" />
+      </types>
+    </custom-types>
+  </types>
+  <items />
+  <models>
+    <model id="p5cd4a61a71f64c318d54b14e8ad0efc6_556372903" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>08/14/2025 22:50:08</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="entity-relationship" id="p40dda12d4d454a8e8316f63c3a688c6b_134770225" name="EntityRelationshipDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-87,-56" zoom="0.7">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>08/14/2025 22:50:08</creation-date>
+          <change-date>08/14/2025 23:00:32</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="937d527a09144a919d5285178b1f88e6" cid="ENT007" type="erd-entity" name="Subcategory_info" creator="" creation-date="08/14/2025 22:50:57">
+            <entity description="" />
+          </item>
+          <item id="1e8787a9541d4929a518e775d0507b8c" cid="REL001" type="erd-relationship" creator="" creation-date="08/14/2025 22:55:48" from="69c03a785a514fa4b610a14f344edb6b" to="63b4a2638ece4c429cc5d061e0f21ba0">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="1">
+              <attribute-pairs>
+                <attribute-pair from-attribute="" to-attribute="" />
+              </attribute-pairs>
+            </erd-relation>
+          </item>
+          <item id="7f236afa50924d5d944eaf5de3682b96" cid="REL013" type="erd-relationship" creator="" creation-date="08/14/2025 23:00:32" from="f64e5a7fae3f43e091d10c3bcd388df5" to="a8d15a4590654fdf953385ce782b2685">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="*">
+              <attribute-pairs>
+                <attribute-pair from-attribute="" to-attribute="" />
+              </attribute-pairs>
+            </erd-relation>
+          </item>
+          <item id="b9b1782082054a9c95792b67e0ef2c3f" cid="REL004" type="erd-relationship" creator="" creation-date="08/14/2025 22:56:54" from="63b4a2638ece4c429cc5d061e0f21ba0" to="1f7028123616426994a83a1edde2e3cc">
+            <erd-relation type="Identifying" multiplicity-from="*" multiplicity-to="*">
+              <attribute-pairs>
+                <attribute-pair from-attribute="" to-attribute="" />
+              </attribute-pairs>
+            </erd-relation>
+          </item>
+          <item id="68518124929f43d78284710a9b63b0d1" cid="ENT008" type="erd-entity" name="Advisory_info" creator="" creation-date="08/14/2025 22:50:59">
+            <entity description="" />
+          </item>
+          <item id="bfb7b51e3cc946348963a0bd5f5b98c2" cid="REL011" type="erd-relationship" creator="" creation-date="08/14/2025 22:59:27" from="88dd61367e824af99427fe4d2b52dc57" to="f64e5a7fae3f43e091d10c3bcd388df5">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="1">
+              <attribute-pairs>
+                <attribute-pair from-attribute="" to-attribute="" />
+              </attribute-pairs>
+            </erd-relation>
+          </item>
+          <item id="a8d15a4590654fdf953385ce782b2685" cid="ENT003" type="erd-entity" name="Rental_info" creator="" creation-date="08/14/2025 22:50:50">
+            <entity description="" />
+          </item>
+          <item id="88dd61367e824af99427fe4d2b52dc57" cid="ENT005" type="erd-entity" name="Wishlist" creator="" creation-date="08/14/2025 22:50:54">
+            <entity description="" />
+          </item>
+          <item id="1f7028123616426994a83a1edde2e3cc" cid="ENT006" type="erd-entity" name="Actor_info" creator="" creation-date="08/14/2025 22:50:56">
+            <entity description="" />
+          </item>
+          <item id="e06e7583d24a4490b97aceacde51f9da" cid="REL003" type="erd-relationship" creator="" creation-date="08/14/2025 22:56:15" from="68518124929f43d78284710a9b63b0d1" to="63b4a2638ece4c429cc5d061e0f21ba0">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="1">
+              <attribute-pairs>
+                <attribute-pair from-attribute="" to-attribute="" />
+              </attribute-pairs>
+            </erd-relation>
+          </item>
+          <item id="63b4a2638ece4c429cc5d061e0f21ba0" cid="ENT001" type="erd-entity" name="Movie_info" creator="" creation-date="08/14/2025 22:50:13">
+            <entity description="" />
+          </item>
+          <item id="a22c38c8cdad40cbbcd2ba0e78a354e0" cid="REL005" type="erd-relationship" creator="" creation-date="08/14/2025 22:57:03" from="63b4a2638ece4c429cc5d061e0f21ba0" to="f85bb2791639443089f714ec843fa013">
+            <erd-relation type="Identifying" multiplicity-from="*" multiplicity-to="*">
+              <attribute-pairs>
+                <attribute-pair from-attribute="" to-attribute="" />
+              </attribute-pairs>
+            </erd-relation>
+          </item>
+          <item id="e9efb5dc7a014ccca924310c882badab" cid="REL009" type="erd-relationship" creator="" creation-date="08/14/2025 22:57:36" from="88dd61367e824af99427fe4d2b52dc57" to="63b4a2638ece4c429cc5d061e0f21ba0">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="*">
+              <attribute-pairs>
+                <attribute-pair from-attribute="" to-attribute="" />
+              </attribute-pairs>
+            </erd-relation>
+          </item>
+          <item id="69c03a785a514fa4b610a14f344edb6b" cid="ENT009" type="erd-entity" name="Category_info" creator="" creation-date="08/14/2025 22:51:00">
+            <entity description="" />
+          </item>
+          <item id="f85bb2791639443089f714ec843fa013" cid="ENT004" type="erd-entity" name="Director_info" creator="" creation-date="08/14/2025 22:50:52">
+            <entity description="" />
+          </item>
+          <item id="ba2a0b29b7e34d3da2c689c49dcdbed3" cid="REL002" type="erd-relationship" creator="" creation-date="08/14/2025 22:55:59" from="69c03a785a514fa4b610a14f344edb6b" to="937d527a09144a919d5285178b1f88e6">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="*">
+              <attribute-pairs>
+                <attribute-pair from-attribute="" to-attribute="" />
+              </attribute-pairs>
+            </erd-relation>
+          </item>
+          <item id="1674b1beb3ff450083360c27e2f67254" cid="REL012" type="erd-relationship" creator="" creation-date="08/14/2025 23:00:02" from="63b4a2638ece4c429cc5d061e0f21ba0" to="a8d15a4590654fdf953385ce782b2685">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="1">
+              <attribute-pairs>
+                <attribute-pair from-attribute="" to-attribute="" />
+              </attribute-pairs>
+            </erd-relation>
+          </item>
+          <item id="f64e5a7fae3f43e091d10c3bcd388df5" cid="ENT002" type="erd-entity" name="Customer_info" creator="" creation-date="08/14/2025 22:50:45">
+            <entity description="" />
+          </item>
+        </abstract-items>
+        <layer id="1383bf82082b44a3829b7546d2503676" name="Default" visible="true" enabled="true" locked="false">
+          <item id="63b4a2638ece4c429cc5d061e0f21ba0" iid="65fbef2aa2eb4ca78bc0d328a7320571" creation-date="08/14/2025 22:50:13" order-index="0" type="entity">
+            <layout ax="450.5" ay="269" awidth="256" aheight="79" x="450.5" y="269" width="256" height="79" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="f64e5a7fae3f43e091d10c3bcd388df5" iid="134496bc24404925a664deedf7f55ffc" creation-date="08/14/2025 22:50:45" order-index="1" type="entity">
+            <layout ax="1188" ay="248" awidth="191" aheight="59" x="1188" y="248" width="191" height="59" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="a8d15a4590654fdf953385ce782b2685" iid="9ae11ea674e54c7aa3dd1db00bbe6b3e" creation-date="08/14/2025 22:50:50" order-index="2" type="entity">
+            <layout ax="868" ay="248" awidth="191" aheight="59" x="868" y="248" width="191" height="59" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="f85bb2791639443089f714ec843fa013" iid="793cba6124d3400289935b0bba4e8b1e" creation-date="08/14/2025 22:50:52" order-index="3" type="entity">
+            <layout ax="641.5" ay="522" awidth="191" aheight="59" x="641.5" y="522" width="191" height="59" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="88dd61367e824af99427fe4d2b52dc57" iid="1944ca51a122431c8f3e32025ce62ed3" creation-date="08/14/2025 22:50:54" order-index="4" type="entity">
+            <layout ax="869.5" ay="419.5" awidth="188" aheight="59" x="869.5" y="419.5" width="188" height="59" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="1f7028123616426994a83a1edde2e3cc" iid="183a17a3810749cdba1dc8318a3c3f78" creation-date="08/14/2025 22:50:56" order-index="5" type="entity">
+            <layout ax="316" ay="522" awidth="191" aheight="59" x="316" y="522" width="191" height="59" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="937d527a09144a919d5285178b1f88e6" iid="025e4d245f0a481ba07631667232f1ca" creation-date="08/14/2025 22:50:57" order-index="6" type="entity">
+            <layout ax="98" ay="419.5" awidth="191" aheight="59" x="98" y="419.5" width="191" height="59" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="68518124929f43d78284710a9b63b0d1" iid="16a85722e99842e98fe97603aada293b" creation-date="08/14/2025 22:50:59" order-index="7" type="entity">
+            <layout ax="483" ay="61" awidth="191" aheight="61" x="483" y="61" width="191" height="61" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="69c03a785a514fa4b610a14f344edb6b" iid="71b25f8425194f809b6f48167d0751ba" creation-date="08/14/2025 22:51:00" order-index="8" type="entity">
+            <layout ax="98" ay="282.5" awidth="191" aheight="52" x="98" y="282.5" width="191" height="52" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="1e8787a9541d4929a518e775d0507b8c" iid="362a858ef5bf494fa5b70817bb33bcb4" creation-date="08/14/2025 22:55:48" order-index="9" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="289" y1="308" x2="450" y2="308" start-border-pos="0.37259615384615385" end-border-pos="0.8765822784810127" name-position="0,20">
+              <points>
+                <point x="289" y="308" />
+                <point x="450" y="308" />
+              </points>
+            </layout>
+            <relation from="69c03a785a514fa4b610a14f344edb6b" from-iid="71b25f8425194f809b6f48167d0751ba" to="63b4a2638ece4c429cc5d061e0f21ba0" to-iid="65fbef2aa2eb4ca78bc0d328a7320571" />
+          </item>
+          <item id="ba2a0b29b7e34d3da2c689c49dcdbed3" iid="4a7df20bd1be4eefb55b5a91d52f9bfc" creation-date="08/14/2025 22:55:59" order-index="10" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="194" y1="334" x2="194" y2="420" start-border-pos="0.6243455497382199" end-border-pos="0.1256544502617801" name-position="0,20">
+              <points>
+                <point x="194" y="334" />
+                <point x="194" y="420" />
+              </points>
+            </layout>
+            <relation from="69c03a785a514fa4b610a14f344edb6b" from-iid="71b25f8425194f809b6f48167d0751ba" to="937d527a09144a919d5285178b1f88e6" to-iid="025e4d245f0a481ba07631667232f1ca" />
+          </item>
+          <item id="e06e7583d24a4490b97aceacde51f9da" iid="cfcf770536774987905c7cc33d666208" creation-date="08/14/2025 22:56:15" order-index="11" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="578" y1="122" x2="578" y2="269" start-border-pos="0.6256544502617801" end-border-pos="0.12451171875" name-position="0,20">
+              <points>
+                <point x="578" y="122" />
+                <point x="578" y="269" />
+              </points>
+            </layout>
+            <relation from="68518124929f43d78284710a9b63b0d1" from-iid="16a85722e99842e98fe97603aada293b" to="63b4a2638ece4c429cc5d061e0f21ba0" to-iid="65fbef2aa2eb4ca78bc0d328a7320571" />
+          </item>
+          <item id="b9b1782082054a9c95792b67e0ef2c3f" iid="5dfa963c32014fdb9630ecf7d8dda015" creation-date="08/14/2025 22:56:54" order-index="12" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="550" y1="348" x2="507" y2="552" start-border-pos="0.65283203125" end-border-pos="0.37711864709854126" start-local-pos="99.5" end-local-pos="30" name-position="0,20">
+              <points>
+                <point x="550" y="348" />
+                <point x="549" y="553" />
+                <point x="507" y="552" />
+              </points>
+            </layout>
+            <relation from="63b4a2638ece4c429cc5d061e0f21ba0" from-iid="65fbef2aa2eb4ca78bc0d328a7320571" to="1f7028123616426994a83a1edde2e3cc" to-iid="183a17a3810749cdba1dc8318a3c3f78" />
+          </item>
+          <item id="a22c38c8cdad40cbbcd2ba0e78a354e0" iid="d638a3ccd9f54ce19591ee71ce989cb1" creation-date="08/14/2025 22:57:03" order-index="13" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-start-point="true" lock-to-fields="false" auto-path="" x1="597" y1="348" x2="642" y2="553" start-border-pos="0.60693359375" end-border-pos="0.8699547719147246" start-local-pos="146.5" name-position="0,20">
+              <points>
+                <point x="597" y="348" />
+                <point x="598.5" y="553" />
+                <point x="642" y="553" />
+              </points>
+            </layout>
+            <relation from="63b4a2638ece4c429cc5d061e0f21ba0" from-iid="65fbef2aa2eb4ca78bc0d328a7320571" to="f85bb2791639443089f714ec843fa013" to-iid="793cba6124d3400289935b0bba4e8b1e" />
+          </item>
+          <item id="e9efb5dc7a014ccca924310c882badab" iid="9f74a069fdb0444cb082072244e750d5" creation-date="08/14/2025 22:57:36" order-index="14" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-end-point="true" lock-to-fields="false" auto-path="" x1="870" y1="449" x2="674" y2="348" start-border-pos="0.875" end-border-pos="0.53173828125" end-local-pos="223.5" name-position="0,20">
+              <points>
+                <point x="870" y="449" />
+                <point x="674" y="449" />
+                <point x="674" y="348" />
+              </points>
+            </layout>
+            <relation from="88dd61367e824af99427fe4d2b52dc57" from-iid="1944ca51a122431c8f3e32025ce62ed3" to="63b4a2638ece4c429cc5d061e0f21ba0" to-iid="65fbef2aa2eb4ca78bc0d328a7320571" />
+          </item>
+          <item id="bfb7b51e3cc946348963a0bd5f5b98c2" iid="be6b3675d3c341c1a457e404511beb9f" creation-date="08/14/2025 22:59:27" order-index="15" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="1058" y1="448" x2="1284" y2="307" start-border-pos="0.3725371279958951" end-border-pos="0.6243455497382199" name-position="0,20">
+              <points>
+                <point x="1058" y="448" />
+                <point x="1284" y="447" />
+                <point x="1284" y="307" />
+              </points>
+            </layout>
+            <relation from="88dd61367e824af99427fe4d2b52dc57" from-iid="1944ca51a122431c8f3e32025ce62ed3" to="f64e5a7fae3f43e091d10c3bcd388df5" to-iid="134496bc24404925a664deedf7f55ffc" />
+          </item>
+          <item id="1674b1beb3ff450083360c27e2f67254" iid="6ba3b49f201246cea988db1846eaa56e" creation-date="08/14/2025 23:00:02" order-index="16" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" start-auto-side="false" lock-start-point="true" lock-to-fields="false" auto-path="" x1="656" y1="269" x2="964" y2="248" start-border-pos="0.20068359375" end-border-pos="0.1256544502617801" start-local-pos="205.5" name-position="0,20">
+              <points>
+                <point x="656" y="269" />
+                <point x="656" y="182" />
+                <point x="964" y="183" />
+                <point x="964" y="248" />
+              </points>
+            </layout>
+            <relation from="63b4a2638ece4c429cc5d061e0f21ba0" from-iid="65fbef2aa2eb4ca78bc0d328a7320571" to="a8d15a4590654fdf953385ce782b2685" to-iid="9ae11ea674e54c7aa3dd1db00bbe6b3e" />
+          </item>
+          <item id="7f236afa50924d5d944eaf5de3682b96" iid="28b0335ada3f4747b87e9644d041b440" creation-date="08/14/2025 23:00:32" order-index="17" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="1188" y1="278" x2="1059" y2="278" start-border-pos="0.8728813559322034" end-border-pos="0.3771186440677966" name-position="0,20">
+              <points>
+                <point x="1188" y="278" />
+                <point x="1059" y="278" />
+              </points>
+            </layout>
+            <relation from="f64e5a7fae3f43e091d10c3bcd388df5" from-iid="134496bc24404925a664deedf7f55ffc" to="a8d15a4590654fdf953385ce782b2685" to-iid="9ae11ea674e54c7aa3dd1db00bbe6b3e" />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="entity-relationship" id="pe7f48f1baf5d446d8d2322e53ac558e6_347584156" name="EntityRelationshipDiagram2" order-index="2" overview-order-index="0" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-196,-91" zoom="0.7">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>08/14/2025 23:04:38</creation-date>
+          <change-date>08/14/2025 23:15:31</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="847ddeaf51ba481590e423b780c5ba98" cid="ENT022" type="erd-entity" name="Entity22" creator="" creation-date="08/14/2025 23:10:44">
+            <entity description="" />
+          </item>
+          <item id="141e7c9603a84115854a83ce1204cc99" cid="ENT025" type="erd-entity" name="Rental_info" creator="" creation-date="08/14/2025 23:12:51">
+            <entity description="" />
+            <attributes>
+              <attribute uid="a582381b3f56c493293a2ddf89120ebf7425" cid="EA032" name="rental_id" type="" type-id="" primary-key="true" nullable="false" creation-date="08/15/2025 10:23:11" />
+              <attribute uid="a39207d1cb83f41ba8c267b0c0f30aef9425" cid="EA033" name="movie_id" type="" type-id="" foreign-key="true" nullable="false" creation-date="08/15/2025 10:23:11" />
+              <attribute uid="a9abf83c5a5c4472ca806675095be5e91170" cid="EA039" name="customer_id" type="" type-id="" foreign-key="true" nullable="false" creation-date="08/15/2025 10:23:25" />
+              <attribute uid="aa77dc357dee5456e8856c6f16a062cc0211" cid="EA034" name="rental_start_date" type="DateTime" type-id="Uml.DateTime" nullable="false" creation-date="08/15/2025 10:21:20" />
+              <attribute uid="a637f3d4e82914951b7ff6a3d1f8d36dd862" cid="EA035" name="rental_expiry_date" type="DateTime" type-id="Uml.DateTime" nullable="false" creation-date="08/15/2025 10:21:33" />
+              <attribute uid="a8d93a5eebc874ca8b864a7759cbe808095" cid="EA036" name="price_paid" type="" type-id="" nullable="false" creation-date="08/15/2025 10:22:07" />
+              <attribute uid="ae18d25f902b74f5ab18d5ac6b98ebe3b183" cid="EA037" name="cc_number" type="int" type-id="int" nullable="false" creation-date="08/15/2025 10:22:54" />
+              <attribute uid="a839dd7cad5e64e56a5fb42e5be7b499d148" cid="EA038" name="cc_type" type="" type-id="" nullable="false" creation-date="08/15/2025 10:23:03" />
+            </attributes>
+          </item>
+          <item id="e70769d7f14d4083b24641b41d354125" cid="REL024" type="erd-relationship" creator="" creation-date="08/14/2025 23:11:05" from="e278b285ac14410ea427bf7ab0fe94b6" to="79b37fd5c89d48f88f112ee0dda0f972">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="*">
+              <attribute-pairs />
+            </erd-relation>
+          </item>
+          <item id="34401b4fcd224281acef32278dca2a37" cid="ENT026" type="erd-entity" name="Customer_info" creator="" creation-date="08/14/2025 23:13:12">
+            <entity description="" />
+            <attributes>
+              <attribute uid="a3d4cfb6aebf54dada0b22a0233df7b01108" cid="EA043" name="customer_id" type="" type-id="" primary-key="true" nullable="false" creation-date="08/15/2025 10:25:39" />
+              <attribute uid="a846dd3e562714310bfa4e206c3280cdb397" cid="EA044" name="customer_first_name" type="" type-id="" nullable="false" creation-date="08/15/2025 10:24:41" />
+              <attribute uid="a18691e909d4d4427a054ee8f666a0dd5753" cid="EA045" name="customer_last_name" type="" type-id="" nullable="false" creation-date="08/15/2025 10:24:50" />
+              <attribute uid="aef2d2e3877ff414c9c67090cbe68ac93515" cid="EA046" name="cc_number" type="" type-id="" nullable="false" creation-date="08/15/2025 10:24:57" />
+              <attribute uid="ab349407aadc84a31af1b1e46ef374b8a448" cid="EA047" name="cc_type" type="" type-id="" nullable="false" creation-date="08/15/2025 10:25:02" />
+              <attribute uid="a421950842d3c4150a182cd0a249dcca5263" cid="EA048" name="address" type="" type-id="" nullable="false" creation-date="08/15/2025 10:25:09" />
+              <attribute uid="a94909ba1afdd4010b3e7627cc8855d89602" cid="EA049" name="postal_code" type="" type-id="" nullable="false" creation-date="08/15/2025 10:25:14" />
+              <attribute uid="a9c802e7323d64287b9cbbad802f3c0df852" cid="EA050" name="customer_email" type="" type-id="" nullable="false" creation-date="08/15/2025 10:25:24" />
+              <attribute uid="a9aa72e2554b24250b8edbba0b95818bd668" cid="EA051" name="phone_number" type="" type-id="" nullable="false" creation-date="08/15/2025 10:25:34" />
+            </attributes>
+            <entity-data>
+              <row uid="edr8033a7bc02404ee2bb0da9738090f5c7159">
+                <v />
+                <v />
+                <v />
+                <v />
+                <v />
+                <v />
+                <v />
+                <v />
+                <v />
+              </row>
+            </entity-data>
+          </item>
+          <item id="cfb34ac1f3ea4bed9c1379c7ccb9ac18" cid="ENT024" type="erd-entity" name="Actor_info" creator="" creation-date="08/14/2025 23:12:01">
+            <entity description="" />
+            <attributes>
+              <attribute uid="ae95dac99497d4d828c3440bb8855600d645" cid="EA019" name="actor_id" type="" type-id="" primary-key="true" nullable="false" creation-date="08/15/2025 10:19:12" />
+              <attribute uid="aba0647519beb4792827f757b9a6248fe489" cid="EA020" name="actor_first_name" type="" type-id="" nullable="false" creation-date="08/15/2025 10:18:47" />
+              <attribute uid="a5dfc65d0f40c4db9beced72c181668e8435" cid="EA021" name="actor_last_name" type="" type-id="" nullable="false" creation-date="08/15/2025 10:18:55" />
+              <attribute uid="aa14302e14c42475097f773b1456725a6947" cid="EA022" name="actor_dob" type="" type-id="" nullable="false" creation-date="08/15/2025 10:19:05" />
+              <attribute uid="a31312f2990c44d7eb9a81d745ce4fa90495" cid="EA023" name="actor_email" type="" type-id="" nullable="false" creation-date="08/15/2025 10:19:11" />
+            </attributes>
+          </item>
+          <item id="1ea575db4c724539ad1663e667dd4a47" cid="REL020" type="erd-relationship" creator="" creation-date="08/14/2025 23:07:51" from="fc806f7677f14b94ae63d33169efd8d4" to="de79c714ad6d4487b819f858e758a3d1">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="*">
+              <attribute-pairs />
+            </erd-relation>
+          </item>
+          <item id="de39ee8fb96f4521a8911ec523aeb26f" cid="REL022" type="erd-relationship" creator="" creation-date="08/14/2025 23:10:24" from="e278b285ac14410ea427bf7ab0fe94b6" to="5416b1e292684f90b3b5f3dbcecfebfb">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="1">
+              <attribute-pairs />
+            </erd-relation>
+          </item>
+          <item id="5997836829834ae29f58dffa7008fd7b" cid="REL025" type="erd-relationship" creator="" creation-date="08/14/2025 23:12:01" from="cfb34ac1f3ea4bed9c1379c7ccb9ac18" to="79b37fd5c89d48f88f112ee0dda0f972">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="*">
+              <attribute-pairs />
+            </erd-relation>
+          </item>
+          <item id="81c318efe4964f01b4b885540957fc82" cid="REL023" type="erd-relationship" creator="" creation-date="08/14/2025 23:10:44" from="e278b285ac14410ea427bf7ab0fe94b6" to="847ddeaf51ba481590e423b780c5ba98">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="0..*">
+              <attribute-pairs />
+            </erd-relation>
+          </item>
+          <item id="03d068729f3b4e6f98bc80bd319c7eaf" cid="REL026" type="erd-relationship" creator="" creation-date="08/14/2025 23:12:51" from="e278b285ac14410ea427bf7ab0fe94b6" to="141e7c9603a84115854a83ce1204cc99">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="1">
+              <attribute-pairs />
+            </erd-relation>
+          </item>
+          <item id="9595663de5254243b3b7be6b60f6d068" cid="REL028" type="erd-relationship" creator="" creation-date="08/14/2025 23:13:31" from="34401b4fcd224281acef32278dca2a37" to="141e7c9603a84115854a83ce1204cc99">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="0..*">
+              <attribute-pairs>
+                <attribute-pair from-attribute="" to-attribute="" />
+              </attribute-pairs>
+            </erd-relation>
+          </item>
+          <item id="79b37fd5c89d48f88f112ee0dda0f972" cid="ENT023" type="erd-entity" name="Actors_in_movie" creator="" creation-date="08/14/2025 23:11:05">
+            <entity description="" />
+            <attributes>
+              <attribute uid="a3fffba1848e04d1081e6eb667ea75099644" cid="EA029" name="movie_id" type="" type-id="" foreign-key="true" nullable="false" creation-date="08/15/2025 10:20:32" />
+              <attribute uid="a65c1c3ce140e44739601f38396697da2644" cid="EA030" name="actor_id" type="" type-id="" foreign-key="true" nullable="false" creation-date="08/15/2025 10:20:32" />
+              <attribute uid="afd7955b4fe3d41838d8a5f3030d7c8cf970" cid="EA031" name="role" type="" type-id="" nullable="false" creation-date="08/15/2025 10:20:30" />
+            </attributes>
+          </item>
+          <item id="e278b285ac14410ea427bf7ab0fe94b6" cid="ENT013" type="erd-entity" name="Movie_info" creator="" creation-date="08/14/2025 23:06:27">
+            <entity description="" />
+            <attributes>
+              <attribute uid="a50123b341c804fd48edf1577935c93fb178" cid="EA001" name="movie_id" type="" type-id="" primary-key="true" nullable="false" creation-date="08/15/2025 10:16:01" />
+              <attribute uid="af0ff02d8c8ea4e60ba5d8cec8b8de1b2180" cid="EA002" name="category_id" type="" type-id="" foreign-key="true" nullable="false" creation-date="08/15/2025 10:16:01" />
+              <attribute uid="a5ddc8aaf12a944fc8a13a4c575c8565c189" cid="EA009" name="director_id" type="" type-id="" foreign-key="true" nullable="false" creation-date="08/15/2025 10:16:01" />
+              <attribute uid="a265333f880c04b30b0a41bd7db94162f189" cid="EA006" name="advisory" type="" type-id="" foreign-key="true" nullable="false" creation-date="08/15/2025 10:16:01" />
+              <attribute uid="af6a8ba30fb0c4aeabb39c515b1d975df189" cid="EA010" name="actor_id" type="" type-id="" foreign-key="true" nullable="false" creation-date="08/15/2025 10:16:01" />
+              <attribute uid="a4ec57b59a66c459ba0e06c22021b4e23928" cid="EA003" name="title" type="String" type-id="Uml.String" nullable="false" creation-date="08/15/2025 10:13:48" />
+              <attribute uid="a808bb61532b2488094fdd6ba3199c3b7585" cid="EA004" name="duration" type="integer" type-id="integer" nullable="false" creation-date="08/15/2025 10:14:06" />
+              <attribute uid="acbf6e266e7f2401f859bee6917f36d5f172" cid="EA005" name="rating" type="" type-id="" nullable="false" creation-date="08/15/2025 10:14:40" />
+              <attribute uid="a8dcc9e511af0466ca53f0f9c30e3170a703" cid="EA007" name="sd_price" type="" type-id="" nullable="false" creation-date="08/15/2025 10:15:26" />
+              <attribute uid="aaad44d83adc54520b235a92c98bd24ca172" cid="EA008" name="hd_price" type="" type-id="" nullable="false" creation-date="08/15/2025 10:15:33" />
+            </attributes>
+          </item>
+          <item id="ab4828998c8448798e609143a252e6b8" cid="ENT020" type="erd-entity" name="Advisory_info" creator="" creation-date="08/14/2025 23:09:20">
+            <entity description="" />
+            <attributes>
+              <attribute uid="a2b7b7453d97341dbb9d96955d967767c377" cid="EA016" name="advisory" type="" type-id="" primary-key="true" nullable="false" creation-date="08/15/2025 10:18:16" />
+              <attribute uid="a2744ffe9f49e4343b9d0ce226149fa4d416" cid="EA017" name="short_desc" type="" type-id="" nullable="false" creation-date="08/15/2025 10:18:10" />
+              <attribute uid="a1942bcee83494d8585c1cbaf018f15bb59" cid="EA018" name="detailed_desc" type="" type-id="" nullable="false" creation-date="08/15/2025 10:18:15" />
+            </attributes>
+          </item>
+          <item id="dc5b4976c6974624b46dba6c3eee1d1b" cid="REL021" type="erd-relationship" creator="" creation-date="08/14/2025 23:09:20" from="e278b285ac14410ea427bf7ab0fe94b6" to="ab4828998c8448798e609143a252e6b8">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="1">
+              <attribute-pairs />
+            </erd-relation>
+          </item>
+          <item id="2404b63153c444b4be407bbc3727d13b" cid="REL019" type="erd-relationship" creator="" creation-date="08/14/2025 23:07:01" from="e278b285ac14410ea427bf7ab0fe94b6" to="fc806f7677f14b94ae63d33169efd8d4">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="0..*">
+              <attribute-pairs />
+            </erd-relation>
+          </item>
+          <item id="f0de1f2c287449e187416e68c6377b0a" cid="REL014" type="erd-relationship" creator="" creation-date="08/14/2025 23:06:27" to="e278b285ac14410ea427bf7ab0fe94b6">
+            <erd-relation type="Identifying" multiplicity-from="0..1" multiplicity-to="1">
+              <attribute-pairs />
+            </erd-relation>
+          </item>
+          <item id="581cab364bad465a84a94fc74b6ba553" cid="REL029" type="erd-relationship" creator="" creation-date="08/14/2025 23:14:24" from="9aafbcb747964d3aa74abc9065624f82" to="e278b285ac14410ea427bf7ab0fe94b6">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="*">
+              <attribute-pairs />
+            </erd-relation>
+          </item>
+          <item id="41fcb50e7636477dbf8be78068b97614" cid="REL030" type="erd-relationship" creator="" creation-date="08/14/2025 23:15:31" from="9aafbcb747964d3aa74abc9065624f82" to="34401b4fcd224281acef32278dca2a37">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="1">
+              <attribute-pairs>
+                <attribute-pair from-attribute="" to-attribute="" />
+              </attribute-pairs>
+            </erd-relation>
+          </item>
+          <item id="5416b1e292684f90b3b5f3dbcecfebfb" cid="ENT021" type="erd-entity" name="Director_info" creator="" creation-date="08/14/2025 23:10:24">
+            <entity description="" />
+            <attributes>
+              <attribute uid="ae829d4fcbf2f4b6f9f65f31a473b38df357" cid="EA024" name="director_id" type="" type-id="" primary-key="true" nullable="false" creation-date="08/15/2025 10:19:58" />
+              <attribute uid="a12521bc68c6d4e4a830fa56a5f3cb72a763" cid="EA025" name="direct_first_name" type="" type-id="" nullable="false" creation-date="08/15/2025 10:19:36" />
+              <attribute uid="acd793ddfda1c4991ba986107f451a79034" cid="EA026" name="direct_last_name" type="" type-id="" nullable="false" creation-date="08/15/2025 10:19:42" />
+              <attribute uid="a1dca6a4ec1044e148ca6a81ae5147a26394" cid="EA027" name="direct_dob" type="" type-id="" nullable="false" creation-date="08/15/2025 10:19:51" />
+              <attribute uid="a6d6c58f9c69042bb8a4dba9673aa12b1910" cid="EA028" name="direct_email" type="" type-id="" nullable="false" creation-date="08/15/2025 10:19:56" />
+            </attributes>
+          </item>
+          <item id="72b87e4446dd41009f904d81c95eec25" cid="REL027" type="erd-relationship" creator="" creation-date="08/14/2025 23:13:12" from="34401b4fcd224281acef32278dca2a37" to="141e7c9603a84115854a83ce1204cc99">
+            <erd-relation type="Identifying" multiplicity-from="1" multiplicity-to="1..*">
+              <attribute-pairs />
+            </erd-relation>
+          </item>
+          <item id="fc806f7677f14b94ae63d33169efd8d4" cid="ENT018" type="erd-entity" name="Category_info" creator="" creation-date="08/14/2025 23:07:01">
+            <entity description="" />
+            <attributes>
+              <attribute uid="a1cc03900a640498f8dce411e5ba09279767" cid="EA014" name="category_id" type="" type-id="" primary-key="true" nullable="false" creation-date="08/15/2025 10:17:48" />
+              <attribute uid="a69e31897e95f406fbbe44058ed7f1be8722" cid="EA015" name="category_name" type="" type-id="" nullable="false" creation-date="08/15/2025 10:17:41" />
+            </attributes>
+          </item>
+          <item id="de79c714ad6d4487b819f858e758a3d1" cid="ENT019" type="erd-entity" name="Subcategory_info" creator="" creation-date="08/14/2025 23:07:51">
+            <entity description="" />
+            <attributes>
+              <attribute uid="a232e162641d64184a7745c40c917a18a955" cid="EA011" name="subcat_id" type="" type-id="" primary-key="true" nullable="false" creation-date="08/15/2025 10:17:20" />
+              <attribute uid="ab30333ebc8ee474db5538bae35c49044955" cid="EA012" name="category_id" type="" type-id="" foreign-key="true" nullable="false" creation-date="08/15/2025 10:17:20" />
+              <attribute uid="a8005a94eeb2b415180079d52bf67b253955" cid="EA013" name="subcat_name" type="" type-id="" nullable="false" creation-date="08/15/2025 10:17:20" />
+            </attributes>
+          </item>
+          <item id="9aafbcb747964d3aa74abc9065624f82" cid="ENT027" type="erd-entity" name="Wishlist" creator="" creation-date="08/14/2025 23:14:24">
+            <entity description="" />
+            <attributes>
+              <attribute uid="a9bc3aef02d0d4841b830984df4cc6ec666" cid="EA040" name="customer_id" type="" type-id="" foreign-key="true" nullable="false" creation-date="08/15/2025 10:24:18" />
+              <attribute uid="ad110f34abf294e77a689bfd545b7d65d66" cid="EA041" name="movie_id" type="" type-id="" foreign-key="true" nullable="false" creation-date="08/15/2025 10:24:18" />
+              <attribute uid="a3a274b44585745f687efab061080e994360" cid="EA042" name="wishlisted_date" type="DateTime" type-id="Uml.DateTime" nullable="false" creation-date="08/15/2025 10:24:13" />
+            </attributes>
+          </item>
+        </abstract-items>
+        <layer id="ba2b6ba6a705427495a467549914b44e" name="Default" visible="true" enabled="true" locked="false">
+          <item id="e278b285ac14410ea427bf7ab0fe94b6" iid="35baef75e0494d3e8a3cec5292055979" creation-date="08/14/2025 23:06:27" order-index="1" type="entity">
+            <layout ax="435" ay="61" awidth="203" aheight="237" x="435" y="61" width="140" height="160" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="fc806f7677f14b94ae63d33169efd8d4" iid="b05fc0fcdd474e4c96f74b63e7f48f18" creation-date="08/14/2025 23:07:01" order-index="3" type="entity">
+            <layout ax="-31" ay="75" awidth="203" aheight="223" x="-31" y="75" width="140" height="160" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="2404b63153c444b4be407bbc3727d13b" iid="f74d3da582d347dd857964ebfcebcaf8" creation-date="08/14/2025 23:07:01" order-index="4" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="435" y1="181" x2="172" y2="185" start-border-pos="0.8731008119220975" end-border-pos="0.3729671426952687" name-position="0,20">
+              <points>
+                <point x="435" y="181" />
+                <point x="172" y="185" />
+              </points>
+            </layout>
+            <relation from="e278b285ac14410ea427bf7ab0fe94b6" from-iid="35baef75e0494d3e8a3cec5292055979" to="fc806f7677f14b94ae63d33169efd8d4" to-iid="b05fc0fcdd474e4c96f74b63e7f48f18" />
+          </item>
+          <item id="de79c714ad6d4487b819f858e758a3d1" iid="72e70172a47d494e9060e95b53dd52cf" creation-date="08/14/2025 23:07:51" order-index="5" type="entity">
+            <layout ax="-31" ay="393" awidth="203" aheight="223" x="-31" y="393" width="140" height="160" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="1ea575db4c724539ad1663e667dd4a47" iid="28396c07b42d4c66a37925a2de094dbb" creation-date="08/14/2025 23:07:51" order-index="6" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="70" y1="298" x2="70" y2="393" start-border-pos="0.625615763546798" end-border-pos="0.12438423645320197" name-position="0,20">
+              <points>
+                <point x="70" y="298" />
+                <point x="70" y="393" />
+              </points>
+            </layout>
+            <relation from="fc806f7677f14b94ae63d33169efd8d4" from-iid="b05fc0fcdd474e4c96f74b63e7f48f18" to="de79c714ad6d4487b819f858e758a3d1" to-iid="72e70172a47d494e9060e95b53dd52cf" />
+          </item>
+          <item id="ab4828998c8448798e609143a252e6b8" iid="6023ee3b856e4821b1bb1249dfc697e1" creation-date="08/14/2025 23:09:20" order-index="7" type="entity">
+            <layout ax="435" ay="-264" awidth="203" aheight="223" x="435" y="-264" width="140" height="160" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="dc5b4976c6974624b46dba6c3eee1d1b" iid="7d90ebc4f3034b088767397e91c8ccb6" creation-date="08/14/2025 23:09:20" order-index="8" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="536" y1="61" x2="536" y2="-41" start-border-pos="0.12438423645320197" end-border-pos="0.625615763546798" name-position="0,20">
+              <points>
+                <point x="536" y="61" />
+                <point x="536" y="-41" />
+              </points>
+            </layout>
+            <relation from="e278b285ac14410ea427bf7ab0fe94b6" from-iid="35baef75e0494d3e8a3cec5292055979" to="ab4828998c8448798e609143a252e6b8" to-iid="6023ee3b856e4821b1bb1249dfc697e1" />
+          </item>
+          <item id="5416b1e292684f90b3b5f3dbcecfebfb" iid="663e47f4387f46368440c90f2a8230c7" creation-date="08/14/2025 23:10:24" order-index="9" type="entity">
+            <layout ax="244" ay="429" awidth="203" aheight="223" x="244" y="429" width="140" height="160" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="de39ee8fb96f4521a8911ec523aeb26f" iid="0a152925f4e543d59dcf6d8d2b82b509" creation-date="08/14/2025 23:10:24" order-index="10" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="536" y1="298" x2="447" y2="540" start-border-pos="0.625615763546798" end-border-pos="0.37443946188340804" name-position="0,20">
+              <points>
+                <point x="536" y="298" />
+                <point x="536.5" y="540" />
+                <point x="447" y="540" />
+              </points>
+            </layout>
+            <relation from="e278b285ac14410ea427bf7ab0fe94b6" from-iid="35baef75e0494d3e8a3cec5292055979" to="5416b1e292684f90b3b5f3dbcecfebfb" to-iid="663e47f4387f46368440c90f2a8230c7" />
+          </item>
+          <item id="79b37fd5c89d48f88f112ee0dda0f972" iid="f4544176bda94ec5b30b0f495df01d6d" creation-date="08/14/2025 23:11:05" order-index="11" type="entity">
+            <layout ax="752" ay="343" awidth="203" aheight="223" x="752" y="343" width="140" height="160" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="e70769d7f14d4083b24641b41d354125" iid="55e144c2089843ad9b364ab0a60154a2" creation-date="08/14/2025 23:11:05" order-index="12" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" start-auto-side="false" lock-start-point="true" lock-to-fields="false" auto-path="" x1="606" y1="298" x2="752" y2="454" start-border-pos="0.5394088663160801" end-border-pos="0.875560538116592" start-local-pos="171" name-position="0,20">
+              <points>
+                <point x="606" y="298" />
+                <point x="606" y="454" />
+                <point x="752" y="454" />
+              </points>
+            </layout>
+            <relation from="e278b285ac14410ea427bf7ab0fe94b6" from-iid="35baef75e0494d3e8a3cec5292055979" to="79b37fd5c89d48f88f112ee0dda0f972" to-iid="f4544176bda94ec5b30b0f495df01d6d" />
+          </item>
+          <item id="cfb34ac1f3ea4bed9c1379c7ccb9ac18" iid="65544d60f9ad4db68c08b4a3d43c9723" creation-date="08/14/2025 23:12:01" order-index="13" type="entity">
+            <layout ax="752" ay="652" awidth="203" aheight="223" x="752" y="652" width="140" height="160" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="5997836829834ae29f58dffa7008fd7b" iid="6a1b353472c0471c8f901bd48e499fa4" creation-date="08/14/2025 23:12:01" order-index="14" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="854" y1="652" x2="854" y2="566" start-border-pos="0.12561576354679804" end-border-pos="0.624384236453202" name-position="0,20">
+              <points>
+                <point x="854" y="652" />
+                <point x="854" y="566" />
+              </points>
+            </layout>
+            <relation from="cfb34ac1f3ea4bed9c1379c7ccb9ac18" from-iid="65544d60f9ad4db68c08b4a3d43c9723" to="79b37fd5c89d48f88f112ee0dda0f972" to-iid="f4544176bda94ec5b30b0f495df01d6d" />
+          </item>
+          <item id="141e7c9603a84115854a83ce1204cc99" iid="dc42281ea94446dcb699c146425ff785" creation-date="08/14/2025 23:12:51" order-index="15" type="entity">
+            <layout ax="1043" ay="75" awidth="258" aheight="223" x="1043" y="75" width="140" height="223" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="03d068729f3b4e6f98bc80bd319c7eaf" iid="b511ef39a9ef46c6857f935803af90e6" creation-date="08/14/2025 23:12:51" order-index="16" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="638" y1="181" x2="1043" y2="185" start-border-pos="0.37654247364414395" end-border-pos="0.876924865448956" name-position="0,20">
+              <points>
+                <point x="638" y="181" />
+                <point x="1043" y="185" />
+              </points>
+            </layout>
+            <relation from="e278b285ac14410ea427bf7ab0fe94b6" from-iid="35baef75e0494d3e8a3cec5292055979" to="141e7c9603a84115854a83ce1204cc99" to-iid="dc42281ea94446dcb699c146425ff785" />
+          </item>
+          <item id="34401b4fcd224281acef32278dca2a37" iid="760a896af3444662987a4e6b34639cb0" creation-date="08/14/2025 23:13:12" order-index="17" type="entity">
+            <layout ax="1436" ay="59" awidth="216" aheight="239" x="1436" y="59" width="140" height="160" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="9595663de5254243b3b7be6b60f6d068" iid="ec74ea2757a84a33b7f2cb68d9f562df" creation-date="08/14/2025 23:13:31" order-index="18" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="1436" y1="178" x2="1301" y2="186" start-border-pos="0.875560536980629" end-border-pos="0.37443946188340804" start-local-pos="111" end-local-pos="111" name-position="0,20">
+              <points>
+                <point x="1436" y="178" />
+                <point x="1301" y="186" />
+              </points>
+            </layout>
+            <relation from="34401b4fcd224281acef32278dca2a37" from-iid="760a896af3444662987a4e6b34639cb0" to="141e7c9603a84115854a83ce1204cc99" to-iid="dc42281ea94446dcb699c146425ff785" />
+          </item>
+          <item id="9aafbcb747964d3aa74abc9065624f82" iid="62492551ce874592aa2ddbb75ead1df9" creation-date="08/14/2025 23:14:24" order-index="19" type="entity">
+            <layout ax="1233" ay="429" awidth="203" aheight="223" x="1233" y="429" width="140" height="160" />
+            <erd-entity show-nullability="true" />
+          </item>
+          <item id="581cab364bad465a84a94fc74b6ba553" iid="e5321e2d74af44ce849cd95247779b1e" creation-date="08/14/2025 23:14:24" order-index="20" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="1233" y1="539" x2="638" y2="230" start-border-pos="0.8765566701846272" end-border-pos="0.42825111746788025" start-local-pos="161" end-local-pos="159" name-position="0,20">
+              <points>
+                <point x="1233" y="539" />
+                <point x="993" y="537" />
+                <point x="993" y="234" />
+                <point x="638" y="230" />
+              </points>
+            </layout>
+            <relation from="9aafbcb747964d3aa74abc9065624f82" from-iid="62492551ce874592aa2ddbb75ead1df9" to="e278b285ac14410ea427bf7ab0fe94b6" to-iid="35baef75e0494d3e8a3cec5292055979" />
+          </item>
+          <item id="41fcb50e7636477dbf8be78068b97614" iid="89d5c6b8cad447819b85157103e861a3" creation-date="08/14/2025 23:15:31" order-index="21" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" line-style="oblique" lock-to-fields="false" auto-path="" x1="1436" y1="540" x2="1543" y2="298" start-border-pos="0.37443946188340804" end-border-pos="0.6265346385814525" name-position="0,20">
+              <points>
+                <point x="1436" y="540" />
+                <point x="1540.5" y="540" />
+                <point x="1543" y="298" />
+              </points>
+            </layout>
+            <relation from="9aafbcb747964d3aa74abc9065624f82" from-iid="62492551ce874592aa2ddbb75ead1df9" to="34401b4fcd224281acef32278dca2a37" to-iid="760a896af3444662987a4e6b34639cb0" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>
